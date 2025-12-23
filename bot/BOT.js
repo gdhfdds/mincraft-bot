@@ -5,7 +5,7 @@ function createBot() {
   const bot = mineflayer.createBot({
     host: 'ip server', // IP السيرفر
     port: 47586 ,          // your server port 
-    username: 'abdallah' // name your bot   
+    username: 'F society' // name your bot   
     // server primume : auth: 'microsoft'
   })
 
@@ -14,7 +14,7 @@ function createBot() {
 
     // يرسل رسائل في الشات كل دقيقة
     setInterval(() => {
-      bot.chat('chat')
+      bot.chat('chat') //write whatever the bot writes 
       bot.chat('chat')
     }, 1800000)
 
@@ -36,3 +36,4 @@ function createBot() {
 }
 
 createBot()
+
